@@ -92,6 +92,7 @@
           <table class="project-table">
             <thead><tr><th scope="col">Project</th><th scope="col">Domain and role relevance</th><th scope="col">Maturity</th><th scope="col">Artefact</th><th scope="col">Key claim</th></tr></thead>
             <tbody>
+              <tr><th scope="row"><a href="#checked-answerability">Checked Answerability</a></th><td>AI safety and evidence assurance</td><td>Verified prototype · empirical pilot pending</td><td>Rocq proofs, OCaml checker and certificates</td><td>Checks whether declared evidence determines an answer, permits contrary histories, or is inconsistent.</td></tr>
               <tr><th scope="row"><a href="#audit-warrants">Proof-Carrying Audit Warrants</a></th><td>AI governance and audit</td><td>v0.1.0 candidate</td><td>Rocq proofs and extracted checker</td><td>Checks whether an earlier audit warrant still holds under declared evidence and policy.</td></tr>
               <tr><th scope="row"><a href="#do333">DO-333 Rocq Assurance Case Study</a></th><td>Safety engineering</td><td>v1.0.0 release</td><td>Flight Guidance proofs and traceability</td><td>Refutes three source-reported requirement defects and proves the corrections within stated domains.</td></tr>
               <tr><th scope="row"><a href="#structural-admissibility">Structural Admissibility Library</a></th><td>Formal methods and semantics</td><td>Mechanised library</td><td>Rocq library and OCaml tests</td><td>Identical observations with different required answers defeat an observation-based decision rule.</td></tr>
@@ -247,6 +248,22 @@
         </div>
 
         <div class="project-grid">
+          <article class="project featured" id="checked-answerability">
+            <ul class="tags" role="list" aria-label="Project tags"><li>Rocq</li><li>OCaml</li><li>AI safety</li><li>Answerability</li></ul>
+            <h3>Checked Answerability</h3>
+            <p><strong>Question:</strong> can an AI system establish that a question is answerable from available observations before presenting an answer as warranted?</p>
+            <p>An AI system should distinguish its ability to generate an answer from its entitlement to assert that answer.</p>
+            <ul>
+              <li>Determined, underdetermined and inconsistent verdicts relative to a declared finite model and assumptions</li>
+              <li>Independently checked certificates, including compatible histories giving different answers</li>
+              <li>Six synthetic cases and a frozen paired LLM evaluation protocol</li>
+            </ul>
+            <p class="writing-status"><strong>Verification.</strong> The repository reports ten main theorems closed under the global context, 1,150 checks and 1,051 rejected tampered certificates. Reproduce with <code>make full</code>.</p>
+            <p class="writing-status"><strong>Trust boundary.</strong> Soundness and completeness concern typed inputs and the declared finite model, not unrestricted natural-language interpretation or empirical adequacy. Extraction, decoding and interpretation remain trusted. Actual LLM evaluation is pending.</p>
+            <p>Related foundations: <a href="#structural-admissibility">Structural Admissibility</a> and <a href="#grounded-transport">Grounded Transport Calculus</a>.</p>
+            <a href="https://github.com/dhwcmoore/checked-answerability">Open repository <span aria-hidden="true">↗</span></a>
+          </article>
+
           <article class="project featured" id="audit-warrants">
             <ul class="tags" role="list" aria-label="Project tags">
               <li>Rocq</li>
