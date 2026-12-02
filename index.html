@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Duston Moore | Formal Verification and Proof-Carrying AI Assurance</title>
-  <meta name="description" content="Machine-checked proofs and executable assurance for AI audit, aerospace flight guidance, GPU memory consistency, and distributed consensus.">
+  <meta name="description" content="Machine-checked proofs, independent checkers and explicit trust boundaries for AI assurance and critical software.">
   <meta name="theme-color" content="#081a2c">
   <meta property="og:title" content="Duston Moore | Formal Verification and Proof-Carrying AI Assurance">
-  <meta property="og:description" content="Machine-checked proofs and executable assurance for AI audit, aerospace flight guidance, GPU memory consistency, and distributed consensus.">
+  <meta property="og:description" content="Machine-checked proofs, independent checkers and explicit trust boundaries for AI assurance and critical software.">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -39,7 +39,7 @@
         <div>
           <p class="eyebrow">Duston Moore, PhD · Formal verification · Automated reasoning · AI assurance</p>
           <h1>Machine-checked verification and <span>proof-carrying assurance</span></h1>
-          <p class="lead">I design and verify proof-carrying assurance tools for AI and critical systems. My work includes AI audit, NASA/Rockwell Collins Flight Guidance, GPU memory consistency, and distributed consensus.</p>
+          <p class="lead">I design and verify proof-carrying assurance tools for AI and critical software. Recent work includes a checker that decides whether records settle a question, an audit-warrant checker, and a Rocq reconstruction of the published NASA/Rockwell Collins Flight Guidance System case study.</p>
           <div class="actions">
             <a class="button primary" href="cv.html">View CV</a>
             <a class="button secondary" href="#flagships">Compare projects</a>
@@ -74,7 +74,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="overview-heading">Research and career overview</h2>
-          <p>I’m an independent researcher and former tenured associate professor of philosophy and Director of General Education at Purdue University Fort Wayne. I also worked as an education developer at the University of Alberta. I bring philosophy of science and technology to a practical question. How can a reviewer tell whether an AI system or other consequential software has enough evidence for the claim it makes?</p>
+          <p>I am an independent researcher. I was a tenured associate professor of philosophy and Director of General Education at Purdue University Fort Wayne (then Indiana University–Purdue University Fort Wayne), and later an education developer at the University of Alberta. My question is practical: how can a reviewer tell whether an AI system, or other consequential software, has the evidence for the claim it makes?</p>
         </div>
         <div class="flagship-grid">
           <a href="#experience"><strong>Review my experience</strong><span>Research, teaching and academic leadership</span></a>
@@ -116,7 +116,7 @@
           <p class="eyebrow">Research profile</p>
           <h2>Research across concepts, proofs, and institutions</h2>
           <p>My question is how a well-formed result becomes a warranted claim about a particular case. I work on abstraction, observation, uncertainty, provenance, and the obligations that remain when an exact result is applied. Some projects are philosophical articles; others develop formal semantics, Rocq proofs, independent checkers, and reproducible examples.</p>
-          <p>I hold a PhD in Philosophy from KU Leuven and previously worked as a tenured Associate Professor and Director of General Education. That experience informs my writing, teaching, assessment, and work across disciplines. The software and proof claims on this site are supported by the linked artefacts, with open boundaries stated alongside them.</p>
+          <p>I hold a PhD in Philosophy from KU Leuven. The software and proof claims on this site link to artefacts that state their own boundaries; the two applied prototypes are private.</p>
         </div>
         <div>
           <p class="eyebrow">Technical profile</p>
@@ -127,7 +127,7 @@
             <div><h3>Engineering environment</h3><p>Linux, Git/GitHub, Make, Dune, opam, pytest, command-line tooling</p></div>
             <div><h3>Verification architecture</h3><p>Coq extraction, proof-carrying certificates, independent verifiers, canonical encodings, replay, differential testing</p></div>
             <div><h3>Mathematical methods</h3><p>Exact rational arithmetic, finite linear algebra, discrete structures, quotient and local-to-global analysis</p></div>
-            <div><h3>AI and assurance</h3><p>Generator–verifier separation, representation collapse, proof-carrying certificates for ML pipelines, specification boundaries, and evidence provenance</p></div>
+            <div><h3>AI and assurance</h3><p>Generator–verifier separation, representation collapse, evaluation of language models against checked reference verdicts, specification boundaries, and evidence provenance</p></div>
             <div><h3>Philosophy and research</h3><p>Philosophy of science and technology, Whitehead, logic, measurement, conceptual analysis, peer-reviewed writing</p></div>
             <div><h3>Communication and leadership</h3><p>University teaching, curriculum and assessment, research planning, technical documentation, interdisciplinary explanation</p></div>
           </div>
@@ -156,7 +156,7 @@
           <article class="writing-card">
             <div class="writing-meta"><span>Philosophy manuscript</span></div>
             <h3>The Work of Exactness: Whitehead, Formal Systems, and Human Artefacts</h3>
-            <p>Argues that exactness, as an operative human artefact, must be constituted and maintained through conceptual, symbolic, material, and institutional work. Formal relations may remain true within a declared order, while their implementation, transmission, and warranted application to changing concrete processes do not maintain themselves.</p>
+            <p>Argues that exactness, as an operative human artefact, must be constituted and maintained through conceptual, symbolic, material, and institutional work. Formal relations may stay true within a declared order; their implementation, transmission and application to changing processes do not maintain themselves.</p>
             <p class="writing-status">Related public work formalises observation-relative admissibility, one necessary condition on application warrant, without claiming that the formal test establishes the model's empirical adequacy.</p>
           </article>
 
@@ -168,9 +168,9 @@
           </article>
 
           <article class="writing-card">
-            <div class="writing-meta"><span>Earlier philosophical publications</span><span>2008</span></div>
+            <div class="writing-meta"><span>Earlier philosophical publications</span><span>2008–2009</span></div>
             <h3>Process philosophy and organisations</h3>
-            <p>“Marcuse and Eternal Objects” appeared in <em>Process Studies</em>; “Propositions in Corporations” appeared in <em>Applied Process Thought II</em>. These publications belong to the philosophical part of my work, alongside current research on exactness, evidence, and application.</p>
+            <p>“Marcuse and Eternal Objects”, <em>Process Studies</em> 37(2), 45–67; “Propositions in Corporations”, in <em>Applied Process Thought II</em> (2009).</p>
           </article>
         </div>
       </div>
@@ -322,7 +322,7 @@
               <li>Two principled repairs: weaken the claim or improve the observation</li>
             </ul>
             <p class="writing-status"><strong>Verification.</strong> 41 Rocq source modules and zero admissions. <code>scripts/build_all.sh</code> compiles the proofs and runs the OCaml tests with Dune.</p>
-            <p class="writing-status"><strong>Trust boundary.</strong> Rocq kernel, declared observation models and eight explicit domain postulates (regional geometry, observation and thresholds), audited in <a href="https://github.com/dhwcmoore/structural-admissibility/blob/HEAD/structural-admissibility-library/ASSUMPTIONS.md">ASSUMPTIONS.md</a>. The executable components additionally depend on the OCaml toolchain.</p>
+            <p class="writing-status"><strong>Trust boundary.</strong> Rocq kernel, declared observation models, and eight named axioms over declared parameters for regions, observations and thresholds, all listed in <a href="https://github.com/dhwcmoore/structural-admissibility/blob/HEAD/structural-admissibility-library/ASSUMPTIONS.md">ASSUMPTIONS.md</a>. The executable components also depend on extraction and the OCaml toolchain.</p>
             <a href="https://github.com/dhwcmoore/structural-admissibility">Open repository <span aria-hidden="true">↗</span></a>
           </article>
 
@@ -336,7 +336,7 @@
             <h3>Proof-Carrying Byzantine Succession</h3>
             <p><strong>Question:</strong> when a distributed system presents one state as the continuation of another, what evidence warrants that claim, and what witness should be returned when replay, reordering, equivocation, or conflicting quorum support defeats it?</p>
             <ul>
-              <li>Complete R0-R18 ladder across 24 kernel modules: R1 implemented structurally, with R0 and R2-R18 proved and zero <code>Admitted</code>/<code>Axiom</code> declarations</li>
+              <li>R0–R18 result ladder across 24 kernel modules: R1 is implemented, R0 and R2–R18 are proved</li>
               <li>Explicit witnesses for fork, replay, reordering, equivocation, and quorum-assumption defeat</li>
               <li>Finite dependency paths propagate upstream defeat into inspectable downstream reassessment obligations</li>
             </ul>
@@ -365,7 +365,7 @@
                 <summary>Project details</summary>
                 <ul>
                   <li>Machine-checked kernel result connecting a validated fibre witness to target-relative inadmissibility</li>
-                  <li>Typed campaign validation and capture/replay architecture with canonical manifests, authentication wiring, policy and context commitment, failure precedence, and fuel accounting</li>
+                  <li>Typed campaign validation and a capture/replay architecture with canonical manifests, authentication, and policy and context binding</li>
                   <li>Review builds include kernel re-checking, assumption inspection, and OCaml harnesses; the broader pipeline has separately tracked obligations</li>
                 </ul>
                 <p class="writing-status">The Phase 1 release includes the Rocq proof core, six extracted OCaml interfaces, a <code>coqchk</code> gate, and adversarial release-gate tests. The review archive records the exact scope of each promoted unit. End-to-end capture/replay correspondence and verified cryptographic primitives are separate claims.</p>
@@ -384,7 +384,7 @@
               </ul>
               <h4>Proof-Carrying Exactness</h4>
               <p><strong>Question:</strong> who checks the checker? A certificate is not made valid by the program that produced it. This repository separates candidate generation from verification and uses exact rational arithmetic at the point where the formal verdict is decided.</p>
-              <p class="writing-status"><strong>Verification.</strong> 37 tracked Rocq source files. <code>make check-all</code> runs the proof, Python, and OCaml checks.</p>
+              <p class="writing-status"><strong>Verification.</strong> The Rocq and OCaml layers are inherited unchanged from the Regional Obstruction Calculus; this repository adds the Python verifier, generator and assessment pipeline. <code>make check-all</code> runs the proof, Python, and OCaml checks.</p>
               <p class="writing-status"><strong>Trust boundary.</strong> Rocq kernel for formal results. Certificate acceptance relies on the verifier, its arithmetic, and canonical input handling.</p>
               <details>
                 <summary>Project details</summary>
@@ -454,7 +454,7 @@
               </ul>
               <h4>Claim-Relative Exactness</h4>
               <p><strong>Question:</strong> must failure to reconstruct the whole state defeat every claim about it? Not necessarily. A global state may fail to exist while a nominated quotient claim remains determined. This project isolates the part of a local-to-global obstruction that is actually visible to the claim.</p>
-              <p class="writing-status"><strong>Verification.</strong> 45 tracked Rocq source files. <code>make check</code> compiles proofs and audits for project-defined axioms.</p>
+              <p class="writing-status"><strong>Verification.</strong> Four new Rocq modules on the 41 inherited from Lift-Descent Exactness. <code>make check</code> compiles the proofs and audits for project-defined axioms.</p>
               <p class="writing-status"><strong>Trust boundary.</strong> Rocq kernel and the declared finite cochain and claim maps.</p>
               <details>
                 <summary>Project details</summary>
@@ -615,7 +615,7 @@
                 <p class="status private">Private research prototype</p>
                 <h3>VeriBound-FCE</h3>
               </div>
-              <span class="maturity">Research prototype</span>
+              <span class="maturity">TRL-3 research prototype</span>
             </div>
             <p class="case-summary">Fusion can produce a cleaner output without proving that its inputs were jointly consistent. VeriBound does not create tracks or combine reports. It checks whether another system's proposed combination is actually supported by the evidence presented for it.</p>
             <div class="case-columns">
@@ -725,14 +725,19 @@
             <p>Research philosophy of science and technology, formal methods, and evidence in consequential systems. Develop proof and software projects from governing claim through implementation, testing, assumption audit, and publication.</p>
           </article>
           <article>
+            <time>Fall 2019–Winter 2020</time>
+            <h3>Sessional Lecturer, Department of Humanities, MacEwan University</h3>
+            <p>Taught undergraduate philosophy courses, including philosophy of health care.</p>
+          </article>
+          <article>
             <time>2015–2016</time>
             <h3>Education Developer, University of Alberta</h3>
             <p>Designed programmes and assessments, led workshops and peer review, supported educational technology, and worked across faculties.</p>
           </article>
           <article>
             <time>2002–2013</time>
-            <h3>Purdue University Fort Wayne</h3>
-            <p>Served concurrently as a tenured Associate Professor of Philosophy and Director of General Education. Led university-wide programme and assessment work across independent academic units.</p>
+            <h3>Purdue University Fort Wayne (then Indiana University–Purdue University Fort Wayne)</h3>
+            <p>Visiting Assistant Professor (2002–2004), Assistant Professor (2004–2009) and tenured Associate Professor of Philosophy (2010–2013); Director of General Education. Led university-wide programme and assessment work across independent academic units.</p>
           </article>
         </div>
       </div>
@@ -747,7 +752,7 @@
         <div>
           <p>My philosophical starting point is Whitehead's view that stable things are produced by organised processes. Region Connection Calculus provides exact terms for how regions connect, overlap, include one another, and share boundaries.</p>
           <p>Those ideas motivate questions; they do not discharge proof obligations. In the software, approximate physical regions are translated into exact finite interfaces, incidence relations, and compatibility rules. The translation is therefore an explicit object to be checked, not a similarity to be waved through.</p>
-          <p>The practical rule is severe but simple: preserve the source, state the conditions, record every conversion, keep unresolved assumptions visible, and never strengthen the conclusion beyond what survives those steps.</p>
+          <p>The practical rule: preserve the source, state the conditions, record every conversion, keep unresolved assumptions visible, and never strengthen the conclusion beyond what survives those steps.</p>
         </div>
       </div>
     </section>

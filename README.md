@@ -12,6 +12,7 @@ A tolerance can be stated. Missing evidence can be identified. A transformation 
 
 The public work separates several obligations that are often collapsed together:
 
+- **Checked answerability:** do the records settle a question under stated assumptions, and does a language model answer or abstain accordingly? The [repository](https://github.com/dhwcmoore/checked-answerability) holds the Rocq checker, two registered experiments and a paper.
 - **Proof-carrying fibre witnesses:** can an independently checked witness establish that a learned observation regime has erased a distinction required by a target predicate? Review artefacts are available on request; each unit records its scope and remaining obligations.
 - **Assurance evidence:** when a machine-checked proof is offered as lifecycle evidence, what does it establish, what assumptions does it depend on, and what remains outside the proof? The public [DO-333 Rocq Assurance Case Study](https://github.com/dhwcmoore/do333-rocq-assurance-case-study) reconstructs selected NASA/Rockwell Collins Flight Guidance System arguments while keeping proof, evidence relevance, objective satisfaction, and certification credit distinct.
 - **Structural admissibility:** can the available observation possibly determine the claim?

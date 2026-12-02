@@ -73,8 +73,8 @@
     <section>
       <h2>Research Profile</h2>
       <p>Researcher working across philosophy of science and technology, formal methods, measurement, and the governance of evidence. I study what a formal result establishes, how it becomes applicable to a particular case, and what keeps its use warranted as systems and institutions change.</p>
-      <p>My technical work develops formal specifications, Rocq/Coq proofs, OCaml and Python checkers, test fixtures, and auditable records for claims in AI and other consequential software. The linked artefacts distinguish proved results from empirical premises and open obligations. My philosophical writing addresses abstraction, exactness, and the conditions of application.</p>
-      <p>I hold a PhD in Philosophy from KU Leuven. As a former tenured Associate Professor and Director of General Education, I also bring university teaching, research writing, peer review, curriculum design, assessment, and cross-unit programme leadership.</p>
+      <p>My technical work develops formal specifications, Rocq/Coq proofs, OCaml and Python checkers, and auditable records for claims in AI and other consequential software, separating proved results from empirical premises and open obligations.</p>
+      <p>I hold a PhD in Philosophy from KU Leuven and was a tenured Associate Professor and Director of General Education, with experience in teaching, peer review, curriculum design, assessment and programme leadership.</p>
     </section>
 
     <section class="skills">
@@ -83,22 +83,32 @@
       <p><strong>Verified and executable systems:</strong> OCaml, Coq extraction, Python, exact arithmetic, command-line tools, property, fixture, differential, and adversarial testing</p>
       <p><strong>Assurance architecture:</strong> proof-carrying certificates, independent checkers, canonical encodings, authenticated manifests, policy and context binding, replay, provenance, explicit trust boundaries</p>
       <p><strong>AI and systems research:</strong> learned observation regimes, audit warrants, model-evidence separation, distributed consistency, sensor-fusion assurance, runtime monitoring</p>
-      <p><strong>Research execution:</strong> research roadmaps, theorem ladders, verification plans, assumption registers, non-claims, reproducible builds, technical and stakeholder communication</p>
-      <p><strong>Mathematical methods:</strong> finite linear algebra, exact rational arithmetic, quotient and factorisation analysis, obstruction methods, finite discrete and local-to-global structures</p>
-      <p><strong>Philosophy and scholarship:</strong> process philosophy, philosophy of science and technology, logic, conceptual analysis, interdisciplinary writing and peer review</p>
-      <p><strong>Teaching and leadership:</strong> university teaching, curriculum, general education, assessment, workshops, programme coordination and technical explanation</p>
+      <p><strong>Mathematical methods:</strong> finite linear algebra, exact rational arithmetic, quotient and obstruction methods, local-to-global structures</p>
+      <p><strong>Philosophy and scholarship:</strong> process philosophy, philosophy of science and technology, logic, peer review</p>
+      <p><strong>Teaching and leadership:</strong> university teaching, curriculum, general education, assessment, workshops</p>
     </section>
 
     <section>
       <h2>Selected Technical Research</h2>
+      <div class="project">
+        <h3>Checked Answerability</h3>
+        <p class="meta">Creator | Rocq/Coq 8.18, extracted OCaml, Python | Public repository and paper, 2026</p>
+        <p>Built a checker that decides whether records settle a question under stated assumptions, as a reference for evaluating language models.</p>
+        <ul>
+          <li>Proved sound and complete in Rocq; an underdetermined verdict carries two compatible histories that disagree, and an independent verifier checks each certificate.</li>
+          <li>Two registered experiments: neither Claude Sonnet 5.5 nor Claude Haiku 5.5 gave an unsupported answer; Haiku's errors were all abstentions.</li>
+        </ul>
+        <p><a href="https://github.com/dhwcmoore/checked-answerability">github.com/dhwcmoore/checked-answerability</a></p>
+      </div>
+
       <div class="project">
         <h3>Proof-Carrying Fibre Witnesses for Learned Observation Regimes</h3>
         <p class="meta">Creator and Lead Researcher | Rocq/Coq 8.18, OCaml | Active research, 2026</p>
         <p>Building a proof-carrying audit system for checking whether a learned observation interface has erased a distinction required by a declared target predicate.</p>
         <ul>
           <li>Proved the kernel result that a checked fibre witness refutes target-relative fibre constancy under an explicit policy.</li>
-          <li>Developed typed campaign validation and capture/replay orchestration with first-failure ordering, fuel accounting, canonical manifest parsing, trust-anchor checks, and committed policy and context binding.</li>
-          <li>Review builds document kernel re-checking, closed assumption checks, and OCaml harnesses. End-to-end capture/replay correspondence and verified cryptographic primitives remain separate claims.</li>
+          <li>Developed typed campaign validation and capture/replay orchestration with canonical manifests, trust-anchor checks, and committed policy and context binding.</li>
+          <li>Review builds re-check the kernel, close the assumption checks and run OCaml harnesses; end-to-end replay correspondence and verified cryptography remain separate claims.</li>
         </ul>
       </div>
 
@@ -109,7 +119,7 @@
         <ul>
           <li>Reproduced three source-reported requirement defects as machine-checked refutations, then proved the corrected requirements over their explicit domains.</li>
           <li>Constructively proved the requirement context inhabited and tested each of eleven high-level requirements by removal.</li>
-          <li>Published a 223-result inventory, proof-footprint audits, traceability checks, assumptions, discrepancies, non-claims, tool-trust boundary, and completion report; <code>coqchk</code> and repository boundary checks run on every verification build.</li>
+          <li>Published a 223-result inventory, proof-footprint audits, traceability checks, non-claims and a completion report; <code>coqchk</code> runs on every verification build.</li>
         </ul>
         <p><a href="https://github.com/dhwcmoore/do333-rocq-assurance-case-study">github.com/dhwcmoore/do333-rocq-assurance-case-study</a></p>
       </div>
@@ -121,17 +131,16 @@
         <ul>
           <li>Formalised warranted, defeated, underdetermined, and inadmissible verdicts, with explicit obligations and witnesses.</li>
           <li>Proved soundness and completeness between a declarative semantics and executable classifier, including preservation and defeat under evidence extension.</li>
-          <li>Built an extracted checker and CLI; 14 public fixtures across three source-gated AI-audit cases agree with the formal decisions. <code>coqchk</code> clean, with no admitted obligations or project axioms.</li>
+          <li>Built an extracted checker and CLI; 14 public fixtures across three AI-audit cases agree with the formal decisions. <code>coqchk</code> clean, with no admissions or project axioms.</li>
         </ul>
         <p><a href="https://github.com/dhwcmoore/proof-carrying-audit-warrants">github.com/dhwcmoore/proof-carrying-audit-warrants</a></p>
       </div>
 
       <div class="project">
         <h3>Regional Obstruction Calculus</h3>
-        <p class="meta">Creator | Rocq 9.x, OCaml, Python | Public research development</p>
+        <p class="meta">Creator | Coq/Rocq 8.18, OCaml, Python | Public research development</p>
         <p>Developed exact rational and machine-checked methods for detecting and auditing local-to-global coherence failure in finite regional systems.</p>
         <ul>
-          <li>Separates repairability, obstruction, refinement persistence, descent, reflection, and presentation-relative verdict invariance rather than treating them as one claim.</li>
           <li>Produces constructive repairs or separating witnesses and proof-carrying certificates checked independently with exact arithmetic.</li>
           <li>The active 37-module Rocq chain is checked with <code>coqc</code> and <code>coqchk</code>; the repository states stronger presentation-invariance claims that remain open.</li>
         </ul>
@@ -145,24 +154,26 @@
       <div class="job">
         <h3>Independent Researcher</h3>
         <p class="meta">Edmonton, Canada | 2023–present</p>
-        <p>Develop independent research in philosophy of science and technology, formal verification, evidence, and assurance for AI and other systems.</p>
         <ul>
-          <li>Carry projects from governing claim and threat model through formalisation, implementation, extraction, test harnesses, verification records, and public release.</li>
-          <li>Design proof-carrying formats and independent checking boundaries that preserve provenance, assumptions, unresolved obligations, and failure witnesses.</li>
-          <li>Write philosophical and technical research manuscripts and documentation for expert and cross-disciplinary readers.</li>
+          <li>Carry projects from governing claim through formalisation, implementation, test harnesses and public release, with independent checkers that preserve assumptions, open obligations and failure witnesses.</li>
         </ul>
+      </div>
+      <div class="job">
+        <h3>Sessional Lecturer, Department of Humanities</h3>
+        <p class="meta">MacEwan University | Fall 2019–Winter 2020</p>
+        <p>Taught undergraduate philosophy courses, including philosophy of health care.</p>
       </div>
       <div class="job">
         <h3>Education Developer</h3>
         <p class="meta">University of Alberta | 2015–2016</p>
-        <p>Designed programmes and assessments, led workshops and peer review, supported educational technology, and worked across faculties.</p>
+        <p>Designed programmes and assessments, led workshops and peer review, and supported educational technology.</p>
       </div>
       <div class="job">
-        <h3>Associate Professor of Philosophy / Director of General Education Assessment</h3>
-        <p class="meta">Purdue University Fort Wayne | 2002–2013</p>
+        <h3>Associate Professor of Philosophy and Director of General Education</h3>
+        <p class="meta">Purdue University Fort Wayne (then Indiana University–Purdue University Fort Wayne) | 2002–2013</p>
         <ul>
-          <li>Published and taught as a tenured researcher; reviewed scholarly work and participated in university governance.</li>
-          <li>Directed institution-wide assessment involving evidence standards, programme requirements, reporting, workshops, and collaboration across independent academic units.</li>
+          <li>Visiting Assistant Professor 2002–2004, Assistant Professor 2004–2009, tenured Associate Professor 2010–2013. Published, taught, reviewed scholarly work and took part in university governance.</li>
+          <li>Directed institution-wide assessment: evidence standards, programme requirements, reporting and workshops.</li>
         </ul>
       </div>
     </section>
@@ -171,14 +182,14 @@
       <h2>Education</h2>
       <p class="edu-title">PhD, Philosophy</p>
       <p class="meta">KU Leuven, Belgium</p>
-      <p>Doctoral and academic research in argument, process ontology, and conceptual structure. Later research connects these concerns with formal specification, measurement, machine-checked proof, and the responsible use of evidence.</p>
+      <p>Doctoral research in argument, process ontology, and conceptual structure.</p>
     </section>
 
     <section>
       <h2>Selected Publications and Writing</h2>
       <p>Moore, D. (2026). “Admissibility defines structural limits on optimisation in artificial intelligence.” <em>Discover Artificial Intelligence</em>, 6, article 1267. <a href="https://doi.org/10.1007/s44163-026-02252-6">https://doi.org/10.1007/s44163-026-02252-6</a>. <a href="Admissibility_Defines_Structural_Limits_Published.pdf">Version of record (PDF)</a>.</p>
-      <p>“Marcuse and Eternal Objects”, <em>Process Studies</em> (2008); “Propositions in Corporations”, <em>Applied Process Thought II</em> (2008).</p>
-      <p>Current manuscripts address operative exactness, Whitehead, warrant debt, and the relation between formal systems and institutional practice.</p>
+      <p>“Marcuse and Eternal Objects”, <em>Process Studies</em> (2008); “Propositions in Corporations”, <em>Applied Process Thought II</em> (2009).</p>
+      <p>Manuscripts: “Checked Answerability: A Verified Benchmark for When Language Models Should Answer or Abstain” (2026, in the project repository); further work on operative exactness, Whitehead, warrant debt, and formal systems in institutional practice.</p>
     </section>
   </main>
 </body>
