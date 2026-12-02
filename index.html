@@ -70,6 +70,23 @@
       </div>
     </section>
 
+    <section class="flagship-feature" id="flagship" aria-labelledby="flagship-heading">
+      <div class="wrap">
+        <div class="flagship-card">
+          <p class="eyebrow">Flagship project</p>
+          <h2 id="flagship-heading">Checked Answerability <span>Machine-checked evaluation of AI answers and abstentions</span></h2>
+          <p>I built a Rocq-verified checker that determines whether a question has a unique answer given the supplied records, observation rules and assumptions. When the evidence leaves the answer open, the checker exhibits two compatible histories that disagree. I used its certificate-backed verdicts to evaluate when language models answered without sufficient evidence and when they abstained despite having enough.</p>
+          <p>The worked example shows the idea at the centre of the project. An agency can know what its record says and what its rule selects while the underlying question about the person remains open.</p>
+          <p class="flagship-result"><strong>Result.</strong> In the withholding pilot neither Claude Sonnet 5.5 nor Claude Haiku 5.5 gave an unsupported answer, and Haiku's errors were all unnecessary abstentions. In the registered follow-up Haiku gave one unsupported definite answer. Across the two experiments the benchmark detected both kinds of error it was built to tell apart.</p>
+          <div class="flagship-actions">
+            <a class="button primary" href="https://dhwcmoore.github.io/checked-answerability/R01-core/">Try the live worked example</a>
+            <a class="button outline" href="https://github.com/dhwcmoore/checked-answerability">Open the repository</a>
+            <a class="button outline" href="https://github.com/dhwcmoore/checked-answerability/blob/main/paper/checked-answerability.pdf">Read the paper</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="overview" aria-labelledby="overview-heading">
       <div class="wrap">
         <div class="section-head">
@@ -256,15 +273,15 @@
             <ul>
               <li>Determined, underdetermined and inconsistent verdicts relative to a declared finite model and stated assumptions</li>
               <li>Independently checked certificates; an underdetermined verdict carries two compatible histories that answer differently</li>
-              <li>Results: neither model gave an answer the records did not support, and Haiku's errors were all abstentions on questions the records settle.</li>
+              <li>Results: in the withholding pilot neither model gave an answer the records did not support, and Haiku's errors were all abstentions on questions the records settle; in the registered follow-up Haiku gave one unsupported definite answer, so the benchmark caught both kinds of error.</li>
             </ul>
-            <p class="writing-status"><strong>Verification.</strong> Ten main theorems closed under the global context; 5,105 test checks, including 4,647 tampered certificates rejected. Reproduce with <code>make full</code>.</p>
+            <p class="writing-status"><strong>Verification.</strong> Ten main theorems closed under the global context; 5,173 test checks, including 4,647 tampered certificates rejected. Reproduce with <code>make full</code>.</p>
             <p class="writing-status"><strong>Trust boundary.</strong> Soundness and completeness concern typed inputs and the declared finite model, not unrestricted natural-language interpretation or empirical adequacy. Extraction, decoding and interpretation remain trusted. Two registered experiments have been run on Claude Sonnet 5.5 and Claude Haiku 5.5. The questions were given in their formal reading, so how a model interprets an ordinary question remains untested.</p>
             <p>Related foundations: <a href="#structural-admissibility">Structural Admissibility</a> and <a href="#grounded-transport">Grounded Transport Calculus</a>.</p>
             <div class="supporting-links">
+              <a href="https://dhwcmoore.github.io/checked-answerability/R01-core/">Open the worked example <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/dhwcmoore/checked-answerability">Open repository <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/dhwcmoore/checked-answerability/blob/main/paper/checked-answerability.pdf">Read the paper <span aria-hidden="true">↗</span></a>
-              <a href="https://dhwcmoore.github.io/checked-answerability/R01-core/index.html">Open the worked example <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
